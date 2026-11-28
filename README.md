@@ -28,7 +28,7 @@ I'm a **full-stack software engineer with 6+ years** of building enterprise prod
 <table>
 <tr><td>
 
-**Full-Stack Developer** · **Gamut Infosystem Pvt. Ltd.** · Kolkata · *Present*
+**Full-Stack Developer** · **Gamut Infosystem Pvt. Ltd.** · Kolkata · *Mar 2025 – Present*
 <br/><sub>Angular 18 · ASP.NET Core 8 · C# · SQL Server · MongoDB</sub>
 
 - Develop and maintain **Farvision**, a Real Estate ERP covering sales, setup and finance workflows.
